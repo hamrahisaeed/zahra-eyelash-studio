@@ -146,3 +146,11 @@ window.addEventListener('load',function(){
 
 .contact-heading-icon{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;width:25px;height:25px;margin-left:8px;color:#f0b5ca;filter:drop-shadow(0 0 5px #d85b8a55)}.contact-heading-icon svg{display:block;width:19px;height:19px}
 </style>
+
+<style id="lash-gallery-mobile-two-columns">
+/* Keep the lash gallery as a clear 2x2 grid on phones; leave the brow gallery unchanged. */
+@media (max-width: 800px) {
+  #gallery .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #gallery .gallery figure { aspect-ratio: 4 / 4.5; border-radius: 12px; }
+}
+</style>
